@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X TJKT - SMKN 2 Marabahan</title>
+    <meta name="description"
+        content="Website Resmi Profil Kelas X Teknik Jaringan Komputer dan Telekomunikasi SMKN 2 Marabahan.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS (CDN for simple JAMstack) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: '#7f1d1d',
+                        maroonLight: '#b91c1c',
+                        accent: '#f97316',
+                        accentHover: '#ea580c',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .glass-dark {
+                @apply bg-maroon/90 backdrop-blur-md border-b border-white/10;
+            }
+        }
+    </style>
+</head>
+
+<body class="antialiased text-slate-800 bg-slate-50">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 glass-dark transition-all duration-300 py-5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div
+                        class="w-10 h-10 bg-accent rounded-lg flex items-center justify-center font-bold text-white text-xl shadow-lg shadow-accent/30">
+                        X
+                    </div>
+                    <span class="font-bold text-xl tracking-tight text-white">TJKT<span
+                            class="text-accent">.</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#profil"
+                        class="text-slate-300 hover:text-white transition-colors font-medium text-sm">Profil</a>
+                    <a href="#struktur"
+                        class="text-slate-300 hover:text-white transition-colors font-medium text-sm">Struktur</a>
+                    <a href="#siswa"
+                        class="text-slate-300 hover:text-white transition-colors font-medium text-sm">Siswa</a>
+                    <a href="#jadwal"
+                        class="text-slate-300 hover:text-white transition-colors font-medium text-sm">Jadwal</a>
+                    <a href="https://github.com/smkn2marabahan" target="_blank"
+                        class="px-5 py-2 rounded-full bg-accent hover:bg-accentHover text-white font-semibold transition-colors text-sm shadow-lg shadow-accent/30">GitHub</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-maroon/95 backdrop-blur-md absolute w-full border-b border-white/10">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#profil"
+                    class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white hover:bg-white/5 rounded-md">Profil</a>
+                <a href="#struktur"
+                    class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white hover:bg-white/5 rounded-md">Struktur</a>
+                <a href="#siswa"
+                    class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white hover:bg-white/5 rounded-md">Siswa</a>
+                <a href="#jadwal"
+                    class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white hover:bg-white/5 rounded-md">Jadwal</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-maroon pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Interactive Constellation Particles -->
+        <div id="particles-js" class="absolute inset-0 z-0 opacity-60"></div>
+
+        <!-- Abstract Background Shapes -->
+        <div class="absolute inset-0 bg-grid-pattern opacity-20 z-0"></div>
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-maroonLight/30 blur-3xl z-0"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-accent/20 blur-3xl z-0"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span
+                class="inline-block py-1 px-3 rounded-full bg-white/10 text-accent font-semibold text-sm mb-6 border border-white/10 backdrop-blur-sm fade-in">SMKN
+                2 Marabahan</span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight mb-8 fade-in"
+                style="transition-delay: 100ms;">
+                Welcome to X TJKT<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-yellow-400">The Future of
+                    Networking.</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-slate-300 fade-in" style="transition-delay: 200ms;">
+                Menghasilkan teknisi jaringan profesional, inovatif, dan berkarakter yang siap menghadapi tantangan
+                dunia digital.
+            </p>
+            <div class="mt-10 flex justify-center gap-4 fade-in" style="transition-delay: 300ms;">
+                <a href="#siswa"
+                    class="px-8 py-3 border border-transparent text-base font-medium rounded-full text-white bg-accent hover:bg-accentHover md:py-4 md:text-lg md:px-10 transition-all hover:shadow-lg hover:shadow-accent/40 hover:-translate-y-1">
+                    Kenali Kami
+                </a>
+                <a href="#profil"
+                    class="px-8 py-3 border border-white/20 text-base font-medium rounded-full text-white bg-white/5 hover:bg-white/10 md:py-4 md:text-lg md:px-10 backdrop-blur-sm transition-all hover:-translate-y-1">
+                    Lebih Lanjut
+                </a>
+            </div>
+        </div>
+
+        <!-- Bottom Wave/Shape Divider -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none z-10"
+            style="transform: translateY(1px);">
+            <svg class="relative block w-[calc(100%+1.3px)] h-[50px] md:h-[100px]" data-name="Layer 1"
+                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,119.93,197.36,107.68,239.5,100.08,280.4,81.44,321.39,56.44Z"
+                    fill="#f8fafc"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Profil Kelas Section -->
+    <section id="profil" class="py-20 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in">
+                <h2 class="text-3xl font-bold text-maroon mb-4">Profil Kelas</h2>
+                <div class="w-24 h-1 bg-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <div
+                        class="bg-white p-8 rounded-3xl shadow-xl shadow-slate-200/50 border border-slate-100 relative">
+                        <div
+                            class="absolute -top-6 -left-6 w-12 h-12 bg-accent text-white flex items-center justify-center rounded-xl rotate-12 shadow-lg">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-800 mb-4">Visi & Misi</h3>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Membentuk generasi ahli IT yang tidak hanya handal dalam mengatur jaringan kompleks, tapi
+                            juga memiliki integritas dan etika kerja yang tinggi. Kami percaya bahwa teknologi harus
+                            digunakan untuk menghubungkan dan memberdayakan masyarakat.
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <span class="text-accent mr-3 mt-1">✔</span>
+                                <span class="text-slate-600">Menguasai dasar hingga lanjutan Teknik Jaringan.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-accent mr-3 mt-1">✔</span>
+                                <span class="text-slate-600">Mempraktikkan budaya kerja industri di sekolah.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-accent mr-3 mt-1">✔</span>
+                                <span class="text-slate-600">Membangun solidaritas dan kerjasama tim yang kuat.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4 fade-in" style="transition-delay: 200ms;">
+                    <div class="bg-maroon rounded-3xl p-6 text-white flex flex-col justify-center shadow-lg hover-lift">
+                        <span class="text-4xl font-bold text-accent mb-2">34</span>
+                        <span class="text-slate-300 font-medium">Siswa Aktif</span>
+                    </div>
+                    <div class="bg-white rounded-3xl p-6 text-slate-800 border border-slate-100 shadow-lg hover-lift">
+                        <span class="text-4xl font-bold text-maroon mb-2">100%</span>
+                        <span class="text-slate-500 font-medium">Semangat dikit belajarnya</span>
+                    </div>
+                    <div
+                        class="bg-white rounded-3xl p-6 text-slate-800 border border-slate-100 shadow-lg col-span-2 hover-lift flex items-center justify-between">
+                        <div>
+                            <span class="text-2xl font-bold text-maroon block mb-1">Lab Jaringan Terpadu</span>
+                            <span class="text-slate-500 font-medium">Fasilitas Lengkap</span>
+                        </div>
+                        <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center text-blue-500">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10">
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Struktur Organisasi Section -->
+    <section id="struktur" class="py-24 bg-slate-900 relative overflow-hidden">
+        <div class="absolute inset-0 bg-grid-pattern opacity-10 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in">
+                <span
+                    class="inline-block py-1 px-3 rounded-full bg-white/10 text-accent font-semibold text-sm mb-4 border border-white/10 backdrop-blur-sm">Pengurus
+                    Kelas</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Struktur Organisasi</h2>
+                <div class="w-24 h-1 bg-accent mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-400">Para penggerak kelas yang berdedikasi menjaga ketertiban dan kemajuan bersama.
+                </p>
+            </div>
+
+            <!-- Tree Container -->
+            <div id="org-container" class="flex flex-col items-center gap-8 md:gap-12">
+                <!-- Data akan di-render via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Siswa Section -->
+    <section id="siswa" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 fade-in">
+                <div>
+                    <h2 class="text-3xl font-bold text-maroon mb-4">Daftar Siswa</h2>
+                    <div class="w-24 h-1 bg-accent rounded-full mb-4"></div>
+                    <p class="text-slate-500">WUJUD ANOMALI masa depan.</p>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <div class="relative">
+                        <input type="text" placeholder="Cari siswa..."
+                            class="pl-10 pr-4 py-2 border border-slate-200 rounded-full focus:outline-none focus:border-maroon focus:ring-1 focus:ring-maroon w-full md:w-64 bg-white shadow-sm">
+                        <svg class="w-5 h-5 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div id="students-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Data akan di-render via JS -->
+            </div>
+
+            <div class="text-center mt-12 fade-in">
+                <button
+                    class="px-8 py-3 bg-white border border-slate-200 text-slate-600 font-semibold rounded-full hover:bg-slate-50 hover:text-maroon transition-colors shadow-sm">
+                    Muat Lebih Banyak
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jadwal Section -->
+    <section id="jadwal" class="py-24 bg-slate-900 relative overflow-hidden">
+        <!-- Background Effects for Glassmorphism to pop -->
+        <div class="absolute inset-0 bg-grid-pattern opacity-10 pointer-events-none"></div>
+        <div
+            class="absolute top-1/2 left-0 w-96 h-96 bg-maroon/20 rounded-full blur-3xl pointer-events-none transform -translate-y-1/2 -translate-x-1/2">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 w-80 h-80 bg-accent/10 rounded-full blur-3xl pointer-events-none transform translate-x-1/3">
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in">
+                <span
+                    class="inline-block py-1 px-3 rounded-full bg-white/10 text-accent font-semibold text-sm mb-4 border border-white/10 backdrop-blur-sm">Tahun
+                    Ajaran 2026</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Jadwal Pelajaran</h2>
+                <div class="w-24 h-1 bg-accent mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-400">Jadwal kelas X TJKT dengan sistem blok dan mata pelajaran konsentrasi
+                    keahlian.</p>
+            </div>
+
+            <div id="schedule-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+                <!-- Data akan di-render via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri/CTA Section -->
+    <section class="py-24 bg-maroon relative overflow-hidden">
+        <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 fade-in">Siap Menjelajahi Dunia Jaringan Bersama
+                Kami?</h2>
+            <p class="text-xl text-slate-300 mb-10 fade-in" style="transition-delay: 100ms;">Lihat lebih banyak kegiatan
+                praktek lab dan keseruan kelas kami di Galeri Instagram Resmi.</p>
+            <a href="#"
+                class="inline-block px-10 py-4 bg-accent hover:bg-accentHover text-white font-bold rounded-full text-lg transition-all hover:shadow-lg hover:shadow-accent/40 hover:-translate-y-1 fade-in"
+                style="transition-delay: 200ms;">
+                Kunjungi Galeri
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-8 h-8 bg-accent rounded text-white flex items-center justify-center font-bold">X
+                        </div>
+                        <span class="text-2xl font-bold text-white">TJKT.</span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed mb-6">
+                        Website Profil Resmi Kelas X Teknik Jaringan Komputer dan Telekomunikasi. SMKN 2 Marabahan.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Tautan Cepat</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#profil" class="text-slate-400 hover:text-white transition-colors">Profil</a></li>
+                        <li><a href="#struktur" class="text-slate-400 hover:text-white transition-colors">Struktur</a>
+                        </li>
+                        <li><a href="#siswa" class="text-slate-400 hover:text-white transition-colors">Siswa</a></li>
+                        <li><a href="#jadwal" class="text-slate-400 hover:text-white transition-colors">Jadwal</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-6">Kontak</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center text-slate-400">
+                            <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            SMKN 2 Marabahan, Barito Kuala
+                        </li>
+                        <li class="flex items-center text-slate-400">
+                            <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            info@smkn2marabahan.sch.id
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-500 text-sm">
+                    &copy; 2026 Kelas X TJKT. Didesain dengan JAMStack.
+                </p>
+                <div class="flex space-x-4">
+                    <!-- Social icons dummy -->
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-accent hover:text-white transition-all">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                        </svg>
+                    </a>
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-accent hover:text-white transition-all">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Cursor Elements -->
+    <div class="custom-cursor hidden md:block"></div>
+    <div class="custom-cursor-ring hidden md:block"></div>
+    <div class="cursor-glow hidden md:block"></div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

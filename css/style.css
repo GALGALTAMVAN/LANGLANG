@@ -1,0 +1,128 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    /* slate-50 */
+    color: #0f172a;
+    /* slate-900 */
+    overflow-x: hidden;
+}
+
+@media (pointer: fine) {
+    body {
+        cursor: none;
+    }
+
+    a,
+    button,
+    input {
+        cursor: none !important;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #7f1d1d;
+    /* maroon */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #b91c1c;
+    /* maroon-light */
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #dc2626;
+    /* maroon-lighter */
+}
+
+/* Micro-animations */
+.hover-lift {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(127, 29, 29, 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Specific background patterns */
+.bg-grid-pattern {
+    background-size: 40px 40px;
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+}
+
+/* Custom Cursor */
+@media (pointer: fine) {
+
+    .custom-cursor,
+    .custom-cursor-ring,
+    .cursor-glow {
+        pointer-events: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        transform: translate(-50%, -50%);
+        z-index: 9999;
+    }
+
+    .custom-cursor {
+        width: 8px;
+        height: 8px;
+        background-color: #f97316;
+        /* accent */
+        border-radius: 50%;
+        transition: transform 0.1s;
+    }
+
+    .custom-cursor-ring {
+        width: 32px;
+        height: 32px;
+        border: 2px solid rgba(249, 115, 22, 0.5);
+        border-radius: 50%;
+        transition: transform 0.15s ease-out;
+    }
+
+    .cursor-glow {
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(circle, rgba(249, 115, 22, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+        border-radius: 50%;
+        z-index: 9998;
+        mix-blend-mode: screen;
+        transition: transform 0.1s ease-out;
+    }
+
+    /* Hover states for cursor */
+    body.hovering .custom-cursor {
+        transform: translate(-50%, -50%) scale(0.5);
+    }
+
+    body.hovering .custom-cursor-ring {
+        transform: translate(-50%, -50%) scale(1.5);
+        background-color: rgba(249, 115, 22, 0.1);
+    }
+}
